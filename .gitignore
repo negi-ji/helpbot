@@ -1,0 +1,19 @@
+# Secret cheezein, kabhi GitHub pe nahi
+.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Data
+*.db
+approvals.json
+
+# Frontend
+node_modules/
+dist/
+
+# Faltu file
+.DS_Store
+*.log
